@@ -6,6 +6,7 @@ Central-Communication,public,no,no,main,Python,NO_CI,NO_CI,,WARNING,partial,COMP
 Devops-Control-Centre,public,no,no,main,Python,WARNING,WARNING,in_progress,WARNING,partial,EXCLUDED,skip,CONFIGURED,4,CI/CD warnings; security warnings
 Discover,public,no,no,main,HTML,NO_CI,NO_CI,,WARNING,partial,COMPLIANT,none,CONFIGURED,2,no CI/CD workflows
 Libris,public,no,no,main,TypeScript,NO_CI,NO_CI,,WARNING,partial,COMPLIANT,none,NOT_CONFIGURED,2,no CI/CD workflows
+private-01dfe61c,private,no,no,main,Python,NO_CI,NO_CI,,UNKNOWN,unknown,UNKNOWN,none,NOT_CONFIGURED,1,no CI/CD workflows
 private-455b6861,private,no,no,main,HTML,NO_CI,NO_CI,,UNKNOWN,unknown,UNKNOWN,none,NOT_CONFIGURED,1,no CI/CD workflows
 private-aa818c64,private,no,no,main,TypeScript,UNKNOWN,WARNING,success,WARNING,unknown,UNKNOWN,none,NOT_CONFIGURED,3,incomplete data for branch protection
 private-caac64ed,private,no,no,main,,UNKNOWN,WARNING,success,UNKNOWN,unknown,UNKNOWN,none,NOT_CONFIGURED,2,"incomplete data for security, branch protection"

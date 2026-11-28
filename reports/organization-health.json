@@ -2,7 +2,7 @@
   "api_limitations": [
     {
       "message": "Dependabot alerts inaccessible",
-      "repositories": 14
+      "repositories": 15
     },
     {
       "message": "Code scanning alerts not enabled or unsupported",
@@ -10,22 +10,22 @@
     },
     {
       "message": "Code scanning alerts inaccessible",
-      "repositories": 5
+      "repositories": 6
     },
     {
       "message": "security_and_analysis not visible to the token",
-      "repositories": 5
+      "repositories": 6
     }
   ],
   "audit": {
-    "api_requests": 146,
+    "api_requests": 154,
     "auth_mode": "github-app",
-    "completeness_percent": 83.9,
-    "duration_seconds": 23.4,
+    "completeness_percent": 81.7,
+    "duration_seconds": 30.1,
     "mode": "audit-only",
-    "run_id": "46122627857",
+    "run_id": "46184004104",
     "status": "PARTIAL",
-    "timestamp": "2026-11-28T07:45:10+00:00"
+    "timestamp": "2026-11-28T19:59:49+00:00"
   },
   "branch_protection": {
     "compliance_percent": 100.0,
@@ -45,25 +45,25 @@
     "success_percent": 100.0
   },
   "completeness": {
-    "checks_completed": 47,
-    "checks_total": 56,
-    "percent": 83.9
+    "checks_completed": 49,
+    "checks_total": 60,
+    "percent": 81.7
   },
   "control_repository": "DevOps-Control-Centre",
   "discovery": {
     "archived": 0,
-    "audited": 14,
+    "audited": 15,
     "excluded": 0,
     "forks": 0,
-    "private": 5,
+    "private": 6,
     "public": 9,
-    "total_discovered": 14,
-    "without_ci": 10
+    "total_discovered": 15,
+    "without_ci": 11
   },
   "environment_statistics": {
     "configured": 3,
     "coverage_percent": 100.0,
-    "not_configured": 9,
+    "not_configured": 10,
     "organization_secrets": {
       "availability": "available",
       "secret_count": 0
@@ -73,18 +73,24 @@
   "excluded_repositories": [],
   "latest_failures": [],
   "metrics": {
-    "applicable": 14,
-    "audited": 14,
+    "applicable": 15,
+    "audited": 15,
     "failed": 0,
     "health_percent": 0.0,
     "healthy": 0,
-    "no_ci": 10,
+    "no_ci": 11,
     "not_applicable": 0,
     "unknown": 2,
     "warning": 2
   },
   "organization": "Go-Satish-Labs",
   "recent_issues": [
+    {
+      "area": "Branch protection",
+      "message": "branch protection unknown: rulesets permission: Upgrade to GitHub Pro or make this repository public to enable this feature.",
+      "repository": "private-01dfe61c",
+      "severity": "UNKNOWN"
+    },
     {
       "area": "Branch protection",
       "message": "branch protection unknown: rulesets permission: Upgrade to GitHub Pro or make this repository public to enable this feature.",
@@ -168,17 +174,11 @@
       "message": "Secret scanning is disabled",
       "repository": "Central-Communication",
       "severity": "WARNING"
-    },
-    {
-      "area": "Security",
-      "message": "Push protection is disabled",
-      "repository": "Central-Communication",
-      "severity": "WARNING"
     }
   ],
   "recommendations": [
     {
-      "message": "Add CI/CD workflows to 10 repository(ies) without them.",
+      "message": "Add CI/CD workflows to 11 repository(ies) without them.",
       "priority": "medium"
     },
     {
@@ -215,9 +215,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-11-27T12:53:25Z",
-        "latest_run_id": 46002412759,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/.github/actions/runs/46002412759",
+        "latest_run_at": "2026-11-28T12:05:08Z",
+        "latest_run_id": 46142910305,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/.github/actions/runs/46142910305",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -668,9 +668,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "in_progress",
-        "latest_run_at": "2026-11-28T07:45:04Z",
-        "latest_run_id": 46122627857,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/46122627857",
+        "latest_run_at": "2026-11-28T19:59:36Z",
+        "latest_run_id": 46184004104,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/46184004104",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -1033,6 +1033,100 @@
         }
       ],
       "fork": false,
+      "name": "private-01dfe61c",
+      "overall": "NO_CI",
+      "primary_language": "Python",
+      "reasons": [
+        "no CI/CD workflows"
+      ],
+      "security": {
+        "actions": {
+          "can_approve_pull_request_reviews": true,
+          "default_workflow_permissions": "read"
+        },
+        "code_scanning": {
+          "availability": "inaccessible",
+          "critical_or_high": 0,
+          "open": null
+        },
+        "coverage": "unknown",
+        "dependabot": {
+          "availability": "inaccessible",
+          "critical_or_high": 0,
+          "open": null
+        },
+        "features": {
+          "dependabot_security_updates": "unknown",
+          "push_protection": "unknown",
+          "secret_scanning": "unknown"
+        },
+        "findings": [],
+        "limitations": [
+          "security_and_analysis not visible to the token",
+          "Dependabot alerts inaccessible",
+          "Code scanning alerts inaccessible"
+        ],
+        "status": "UNKNOWN",
+        "third_party_actions": {
+          "total": 0,
+          "unpinned": 0
+        }
+      },
+      "url": null,
+      "visibility": "private"
+    },
+    {
+      "archived": false,
+      "branch": {
+        "action": "none",
+        "existing_ruleset_count": 0,
+        "reason": "rulesets permission: Upgrade to GitHub Pro or make this repository public to enable this feature.",
+        "scope": "repository",
+        "status": "UNKNOWN"
+      },
+      "ci": {
+        "active_workflows": 0,
+        "build_configured": false,
+        "consecutive_failures": 0,
+        "deploy_configured": false,
+        "error": null,
+        "failed_jobs": [],
+        "findings": [],
+        "invalid_files": [],
+        "latest_conclusion": null,
+        "latest_run_at": null,
+        "latest_run_id": null,
+        "latest_run_url": null,
+        "recent_cancellations": 0,
+        "recent_failures": 0,
+        "recent_runs": 0,
+        "stale": false,
+        "status": "NO_CI",
+        "tests_configured": false,
+        "workflow_count": 0
+      },
+      "default_branch": "main",
+      "environment": {
+        "availability": "available",
+        "environment_count": 0,
+        "environment_secret_count": 0,
+        "error": null,
+        "findings": [],
+        "limitations": [],
+        "protected_environments": 0,
+        "repository_secret_count": 0,
+        "status": "NOT_CONFIGURED",
+        "unprotected_production": 0
+      },
+      "errors": [],
+      "findings": [
+        {
+          "area": "Branch protection",
+          "message": "branch protection unknown: rulesets permission: Upgrade to GitHub Pro or make this repository public to enable this feature.",
+          "severity": "UNKNOWN"
+        }
+      ],
+      "fork": false,
       "name": "private-455b6861",
       "overall": "NO_CI",
       "primary_language": "HTML",
@@ -1213,8 +1307,8 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-11-28T03:30:05Z",
-        "latest_run_id": 46103139853,
+        "latest_run_at": "2026-11-28T12:14:10Z",
+        "latest_run_id": 46143638734,
         "latest_run_url": null,
         "recent_cancellations": 0,
         "recent_failures": 0,
