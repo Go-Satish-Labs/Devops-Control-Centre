@@ -9,11 +9,11 @@
       "repositories": 9
     },
     {
-      "message": "Code scanning alerts inaccessible",
+      "message": "security_and_analysis not visible to the token",
       "repositories": 6
     },
     {
-      "message": "security_and_analysis not visible to the token",
+      "message": "Code scanning alerts inaccessible",
       "repositories": 6
     }
   ],
@@ -21,11 +21,11 @@
     "api_requests": 154,
     "auth_mode": "github-app",
     "completeness_percent": 81.7,
-    "duration_seconds": 32.5,
+    "duration_seconds": 32.1,
     "mode": "audit-only",
-    "run_id": "47293003007",
+    "run_id": "47422290620",
     "status": "PARTIAL",
-    "timestamp": "2026-12-04T07:54:50+00:00"
+    "timestamp": "2026-12-04T20:48:28+00:00"
   },
   "branch_protection": {
     "compliance_percent": 100.0,
@@ -668,9 +668,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "in_progress",
-        "latest_run_at": "2026-12-04T07:54:30Z",
-        "latest_run_id": 47293003007,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/47293003007",
+        "latest_run_at": "2026-12-04T20:48:18Z",
+        "latest_run_id": 47422290620,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/47422290620",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -1307,8 +1307,8 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-12-04T04:13:06Z",
-        "latest_run_id": 47264920714,
+        "latest_run_at": "2026-12-04T13:53:59Z",
+        "latest_run_id": 47348310472,
         "latest_run_url": null,
         "recent_cancellations": 0,
         "recent_failures": 0,
