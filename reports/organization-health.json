@@ -9,11 +9,11 @@
       "repositories": 9
     },
     {
-      "message": "security_and_analysis not visible to the token",
+      "message": "Code scanning alerts inaccessible",
       "repositories": 6
     },
     {
-      "message": "Code scanning alerts inaccessible",
+      "message": "security_and_analysis not visible to the token",
       "repositories": 6
     }
   ],
@@ -21,11 +21,11 @@
     "api_requests": 154,
     "auth_mode": "github-app",
     "completeness_percent": 81.7,
-    "duration_seconds": 29.5,
+    "duration_seconds": 28.3,
     "mode": "audit-only",
-    "run_id": "47623045925",
+    "run_id": "47697875644",
     "status": "PARTIAL",
-    "timestamp": "2026-12-06T07:28:56+00:00"
+    "timestamp": "2026-12-06T20:28:57+00:00"
   },
   "branch_protection": {
     "compliance_percent": 100.0,
@@ -215,9 +215,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-12-05T12:22:22Z",
-        "latest_run_id": 47519295437,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/.github/actions/runs/47519295437",
+        "latest_run_at": "2026-12-06T12:18:47Z",
+        "latest_run_id": 47648538050,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/.github/actions/runs/47648538050",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -668,9 +668,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "in_progress",
-        "latest_run_at": "2026-12-06T07:28:37Z",
-        "latest_run_id": 47623045925,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/47623045925",
+        "latest_run_at": "2026-12-06T20:28:46Z",
+        "latest_run_id": 47697875644,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/47697875644",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -1307,8 +1307,8 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-12-06T01:47:46Z",
-        "latest_run_id": 47594906496,
+        "latest_run_at": "2026-12-06T18:10:38Z",
+        "latest_run_id": 47683605937,
         "latest_run_url": null,
         "recent_cancellations": 0,
         "recent_failures": 0,
