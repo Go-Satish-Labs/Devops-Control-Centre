@@ -21,11 +21,11 @@
     "api_requests": 154,
     "auth_mode": "github-app",
     "completeness_percent": 81.7,
-    "duration_seconds": 47.3,
+    "duration_seconds": 35.9,
     "mode": "audit-only",
-    "run_id": "49303338939",
+    "run_id": "49556182105",
     "status": "PARTIAL",
-    "timestamp": "2026-12-14T13:59:50+00:00"
+    "timestamp": "2026-12-15T13:54:12+00:00"
   },
   "branch_protection": {
     "compliance_percent": 100.0,
@@ -123,6 +123,12 @@
     },
     {
       "area": "CI/CD",
+      "message": "all workflows are disabled",
+      "repository": ".github",
+      "severity": "WARNING"
+    },
+    {
+      "area": "CI/CD",
       "message": "no automated test step detected",
       "repository": ".github",
       "severity": "WARNING"
@@ -168,12 +174,6 @@
       "message": "Push protection is disabled",
       "repository": "Book_Reader",
       "severity": "WARNING"
-    },
-    {
-      "area": "Security",
-      "message": "Secret scanning is disabled",
-      "repository": "Central-Communication",
-      "severity": "WARNING"
     }
   ],
   "recommendations": [
@@ -201,7 +201,7 @@
         "status": "EXCLUDED"
       },
       "ci": {
-        "active_workflows": 1,
+        "active_workflows": 0,
         "build_configured": false,
         "consecutive_failures": 0,
         "deploy_configured": false,
@@ -209,15 +209,19 @@
         "failed_jobs": [],
         "findings": [
           {
+            "message": "all workflows are disabled",
+            "severity": "WARNING"
+          },
+          {
             "message": "no automated test step detected",
             "severity": "WARNING"
           }
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-12-13T18:08:39Z",
-        "latest_run_id": 49144906120,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/.github/actions/runs/49144906120",
+        "latest_run_at": "2026-12-14T19:48:40Z",
+        "latest_run_id": 49377073035,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/.github/actions/runs/49377073035",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -241,6 +245,11 @@
       },
       "errors": [],
       "findings": [
+        {
+          "area": "CI/CD",
+          "message": "all workflows are disabled",
+          "severity": "WARNING"
+        },
         {
           "area": "CI/CD",
           "message": "no automated test step detected",
@@ -668,9 +677,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "in_progress",
-        "latest_run_at": "2026-12-14T13:59:40Z",
-        "latest_run_id": 49303338939,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/49303338939",
+        "latest_run_at": "2026-12-15T13:54:02Z",
+        "latest_run_id": 49556182105,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/49556182105",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -1307,8 +1316,8 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-12-14T02:25:08Z",
-        "latest_run_id": 49198274430,
+        "latest_run_at": "2026-12-15T13:37:23Z",
+        "latest_run_id": 49552919481,
         "latest_run_url": null,
         "recent_cancellations": 0,
         "recent_failures": 0,
