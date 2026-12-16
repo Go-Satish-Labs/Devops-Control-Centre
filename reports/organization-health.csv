@@ -1,7 +1,7 @@
 repository,visibility,archived,fork,default_branch,primary_language,overall,ci_status,ci_latest_conclusion,security_status,security_coverage,branch_status,branch_action,environment_status,finding_count,reasons
 .github,public,no,no,main,Python,WARNING,WARNING,success,WARNING,partial,EXCLUDED,skip,NOT_CONFIGURED,4,CI/CD warnings; security warnings
 api,public,no,no,main,Python,NO_CI,NO_CI,,WARNING,partial,COMPLIANT,none,WARNING,3,no CI/CD workflows
-Book_Reader,public,no,no,main,JavaScript,NO_CI,NO_CI,,UNKNOWN,unknown,COMPLIANT,none,CONFIGURED,0,no CI/CD workflows
+Book_Reader,public,no,no,main,JavaScript,NO_CI,NO_CI,,WARNING,partial,COMPLIANT,none,CONFIGURED,2,no CI/CD workflows
 Central-Communication,public,no,no,main,Python,NO_CI,NO_CI,,WARNING,partial,COMPLIANT,none,NOT_CONFIGURED,2,no CI/CD workflows
 Devops-Control-Centre,public,no,no,main,Python,WARNING,WARNING,in_progress,WARNING,partial,EXCLUDED,skip,CONFIGURED,4,CI/CD warnings; security warnings
 Discover,public,no,no,main,HTML,NO_CI,NO_CI,,WARNING,partial,COMPLIANT,none,CONFIGURED,2,no CI/CD workflows
