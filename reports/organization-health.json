@@ -10,22 +10,26 @@
     },
     {
       "message": "security_and_analysis not visible to the token",
-      "repositories": 6
+      "repositories": 7
     },
     {
       "message": "Code scanning alerts inaccessible",
       "repositories": 6
+    },
+    {
+      "message": "repository details server",
+      "repositories": 1
     }
   ],
   "audit": {
-    "api_requests": 154,
+    "api_requests": 160,
     "auth_mode": "github-app",
-    "completeness_percent": 81.7,
-    "duration_seconds": 35.9,
+    "completeness_percent": 80.0,
+    "duration_seconds": 79.7,
     "mode": "audit-only",
-    "run_id": "49556182105",
+    "run_id": "49754091308",
     "status": "PARTIAL",
-    "timestamp": "2026-12-15T13:54:12+00:00"
+    "timestamp": "2026-12-16T08:31:25+00:00"
   },
   "branch_protection": {
     "compliance_percent": 100.0,
@@ -45,9 +49,9 @@
     "success_percent": 100.0
   },
   "completeness": {
-    "checks_completed": 49,
+    "checks_completed": 48,
     "checks_total": 60,
-    "percent": 81.7
+    "percent": 80.0
   },
   "control_repository": "DevOps-Control-Centre",
   "discovery": {
@@ -166,13 +170,13 @@
     {
       "area": "Security",
       "message": "Secret scanning is disabled",
-      "repository": "Book_Reader",
+      "repository": "Central-Communication",
       "severity": "WARNING"
     },
     {
       "area": "Security",
       "message": "Push protection is disabled",
-      "repository": "Book_Reader",
+      "repository": "Central-Communication",
       "severity": "WARNING"
     }
   ],
@@ -479,18 +483,7 @@
         "unprotected_production": 0
       },
       "errors": [],
-      "findings": [
-        {
-          "area": "Security",
-          "message": "Secret scanning is disabled",
-          "severity": "WARNING"
-        },
-        {
-          "area": "Security",
-          "message": "Push protection is disabled",
-          "severity": "WARNING"
-        }
-      ],
+      "findings": [],
       "fork": false,
       "name": "Book_Reader",
       "overall": "NO_CI",
@@ -508,32 +501,25 @@
           "critical_or_high": 0,
           "open": null
         },
-        "coverage": "partial",
+        "coverage": "unknown",
         "dependabot": {
           "availability": "inaccessible",
           "critical_or_high": 0,
           "open": null
         },
         "features": {
-          "dependabot_security_updates": "disabled",
-          "push_protection": "disabled",
-          "secret_scanning": "disabled"
+          "dependabot_security_updates": "unknown",
+          "push_protection": "unknown",
+          "secret_scanning": "unknown"
         },
-        "findings": [
-          {
-            "message": "Secret scanning is disabled",
-            "severity": "WARNING"
-          },
-          {
-            "message": "Push protection is disabled",
-            "severity": "WARNING"
-          }
-        ],
+        "findings": [],
         "limitations": [
+          "repository details server",
+          "security_and_analysis not visible to the token",
           "Dependabot alerts inaccessible",
           "Code scanning alerts not enabled or unsupported"
         ],
-        "status": "WARNING",
+        "status": "UNKNOWN",
         "third_party_actions": {
           "total": 0,
           "unpinned": 0
@@ -677,9 +663,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "in_progress",
-        "latest_run_at": "2026-12-15T13:54:02Z",
-        "latest_run_id": 49556182105,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/49556182105",
+        "latest_run_at": "2026-12-16T08:31:15Z",
+        "latest_run_id": 49754091308,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/49754091308",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -1316,8 +1302,8 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "success",
-        "latest_run_at": "2026-12-15T13:37:23Z",
-        "latest_run_id": 49552919481,
+        "latest_run_at": "2026-12-16T06:47:25Z",
+        "latest_run_id": 49737925376,
         "latest_run_url": null,
         "recent_cancellations": 0,
         "recent_failures": 0,
@@ -1816,6 +1802,6 @@
     "critical": 0,
     "open_code_scanning_alerts": 0,
     "open_dependabot_alerts": 0,
-    "warning": 10
+    "warning": 9
   }
 }
