@@ -9,23 +9,23 @@
       "repositories": 9
     },
     {
-      "message": "security_and_analysis not visible to the token",
+      "message": "Code scanning alerts inaccessible",
       "repositories": 6
     },
     {
-      "message": "Code scanning alerts inaccessible",
+      "message": "security_and_analysis not visible to the token",
       "repositories": 6
     }
   ],
   "audit": {
-    "api_requests": 154,
+    "api_requests": 155,
     "auth_mode": "github-app",
     "completeness_percent": 81.7,
-    "duration_seconds": 26.0,
+    "duration_seconds": 29.2,
     "mode": "audit-only",
-    "run_id": "50297435178",
+    "run_id": "50396817146",
     "status": "PARTIAL",
-    "timestamp": "2026-12-18T12:41:52+00:00"
+    "timestamp": "2026-12-18T21:57:47+00:00"
   },
   "branch_protection": {
     "compliance_percent": 100.0,
@@ -39,10 +39,10 @@
   },
   "ci_statistics": {
     "evaluated": 3,
-    "latest_failed": 0,
-    "latest_success": 3,
-    "repeated_failures": 0,
-    "success_percent": 100.0
+    "latest_failed": 1,
+    "latest_success": 2,
+    "repeated_failures": 1,
+    "success_percent": 66.7
   },
   "completeness": {
     "checks_completed": 49,
@@ -71,20 +71,41 @@
     "warnings": 2
   },
   "excluded_repositories": [],
-  "latest_failures": [],
+  "latest_failures": [
+    {
+      "conclusion": "failure",
+      "consecutive_failures": 2,
+      "failed_jobs": [],
+      "repository": "private-caac64ed",
+      "run_at": "2026-12-18T20:52:09Z",
+      "run_url": null
+    }
+  ],
   "metrics": {
     "applicable": 15,
     "audited": 15,
-    "failed": 0,
+    "failed": 1,
     "health_percent": 0.0,
     "healthy": 0,
     "no_ci": 11,
     "not_applicable": 0,
-    "unknown": 2,
+    "unknown": 1,
     "warning": 2
   },
   "organization": "Go-Satish-Labs",
   "recent_issues": [
+    {
+      "area": "CI/CD",
+      "message": "latest default-branch run concluded: failure",
+      "repository": "private-caac64ed",
+      "severity": "FAILED"
+    },
+    {
+      "area": "CI/CD",
+      "message": "2 consecutive failed runs",
+      "repository": "private-caac64ed",
+      "severity": "FAILED"
+    },
     {
       "area": "Branch protection",
       "message": "branch protection unknown: rulesets permission: Upgrade to GitHub Pro or make this repository public to enable this feature.",
@@ -162,21 +183,17 @@
       "message": "Push protection is disabled",
       "repository": "api",
       "severity": "WARNING"
-    },
-    {
-      "area": "Security",
-      "message": "Secret scanning is disabled",
-      "repository": "Book_Reader",
-      "severity": "WARNING"
-    },
-    {
-      "area": "Security",
-      "message": "Push protection is disabled",
-      "repository": "Book_Reader",
-      "severity": "WARNING"
     }
   ],
   "recommendations": [
+    {
+      "message": "Investigate failing latest CI/CD runs in 1 repository(ies); see latest_failures.",
+      "priority": "high"
+    },
+    {
+      "message": "Stabilise 1 repository(ies) with repeated consecutive failures.",
+      "priority": "medium"
+    },
     {
       "message": "Add CI/CD workflows to 11 repository(ies) without them.",
       "priority": "medium"
@@ -677,9 +694,9 @@
         ],
         "invalid_files": [],
         "latest_conclusion": "in_progress",
-        "latest_run_at": "2026-12-18T12:41:35Z",
-        "latest_run_id": 50297435178,
-        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/50297435178",
+        "latest_run_at": "2026-12-18T21:57:34Z",
+        "latest_run_id": 50396817146,
+        "latest_run_url": "https://github.com/Go-Satish-Labs/Devops-Control-Centre/actions/runs/50396817146",
         "recent_cancellations": 0,
         "recent_failures": 0,
         "recent_runs": 20,
@@ -1304,26 +1321,34 @@
       "ci": {
         "active_workflows": 1,
         "build_configured": false,
-        "consecutive_failures": 0,
+        "consecutive_failures": 2,
         "deploy_configured": false,
         "error": null,
         "failed_jobs": [],
         "findings": [
+          {
+            "message": "latest default-branch run concluded: failure",
+            "severity": "FAILED"
+          },
+          {
+            "message": "2 consecutive failed runs",
+            "severity": "FAILED"
+          },
           {
             "message": "no automated test step detected",
             "severity": "WARNING"
           }
         ],
         "invalid_files": [],
-        "latest_conclusion": "success",
-        "latest_run_at": "2026-12-18T11:17:07Z",
-        "latest_run_id": 50284069450,
+        "latest_conclusion": "failure",
+        "latest_run_at": "2026-12-18T20:52:09Z",
+        "latest_run_id": 50385981311,
         "latest_run_url": null,
         "recent_cancellations": 0,
-        "recent_failures": 0,
+        "recent_failures": 2,
         "recent_runs": 20,
         "stale": false,
-        "status": "WARNING",
+        "status": "FAILED",
         "tests_configured": false,
         "workflow_count": 1
       },
@@ -1344,6 +1369,16 @@
       "findings": [
         {
           "area": "CI/CD",
+          "message": "latest default-branch run concluded: failure",
+          "severity": "FAILED"
+        },
+        {
+          "area": "CI/CD",
+          "message": "2 consecutive failed runs",
+          "severity": "FAILED"
+        },
+        {
+          "area": "CI/CD",
           "message": "no automated test step detected",
           "severity": "WARNING"
         },
@@ -1355,10 +1390,10 @@
       ],
       "fork": false,
       "name": "private-caac64ed",
-      "overall": "UNKNOWN",
+      "overall": "FAILED",
       "primary_language": null,
       "reasons": [
-        "incomplete data for security, branch protection"
+        "CI/CD failing"
       ],
       "security": {
         "actions": {
